@@ -1,0 +1,9 @@
+{
+  "name": "quizquake",
+  "version": "2.0.0",
+  "description": "QuizQuake — adaptive CSE-DS quiz arena with a Node.js backend",
+  "main": "server/server.js",
+  "scripts": { "start": "node server/server.js", "dev": "node --watch server/server.js" },
+  "engines": { "node": ">=16" },
+  "license": "MIT"
+}
